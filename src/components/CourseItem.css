@@ -1,0 +1,33 @@
+.course-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.course-info h3 {
+  margin: 0;
+}
+
+.course-info p {
+  margin: 2px 0 0 0;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}

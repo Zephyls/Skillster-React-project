@@ -1,0 +1,30 @@
+.course-list-container {
+  width: 450px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.course-form {
+  margin-bottom: 20px;
+}
+
+.course-form input {
+  padding: 8px;
+  margin-right: 8px;
+}
+
+.course-form select {
+  padding: 8px;
+  margin-right: 8px;
+}
+
+.course-form button {
+  padding: 8px 12px;
+}
+
+.course-list {
+  margin-top: 10px;
+}
